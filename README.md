@@ -3,7 +3,7 @@ My latest creative pursuits
 
 I built this site over my Fall 2026 semester at Syracuse to neatly display my recent and future design and development work in one spot.
 
-<img width="328" height="210" alt="video-preview" src="https://github.com/user-attachments/assets/ef7198e7-4090-4fff-aa5a-e22990d60a73" />
+https://github.com/user-attachments/assets/95dbed54-fae7-4837-817a-fa0575f3e667
 
 ## ⭐️ Inside you'll find:
 * My 3D modeling work
