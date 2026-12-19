@@ -16,4 +16,4 @@ I built this site over my Fall 2026 semester at Syracuse to neatly display my re
 * Hand-coded using HTML, CSS, JavaScript (No frameworks)
 * Hosted by Github Pages
 
-Feedback is much appreciates!
+Feedback is much appreciated!
