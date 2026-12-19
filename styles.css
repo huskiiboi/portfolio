@@ -427,6 +427,7 @@ nav {
         width: calc(64px * 2.5);
     }
     .about {
+        display: flex;
         flex-direction: column;
         padding: 10px 10px;
     }
