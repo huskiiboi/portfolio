@@ -49,12 +49,12 @@ for (let i = 0; i < count; i++) {
     field.appendChild(s);
 }
 
-// ---------------- dialogs ------------------------ //
-document.querySelectorAll('[data-dialog]').forEach(card => {
-    const dialog = document.getElementById(card.dataset.dialog);
-    card.addEventListener('click', () => dialog.showModal());
-})
+    // // ---------------- dialogs ------------------------ //
+    // document.querySelectorAll('[data-dialog]').forEach(card => {
+    //     const dialog = document.getElementById(card.dataset.dialog);
+    //     card.addEventListener('click', () => dialog.showModal());
+    // })
 
-document.querySelectorAll('.dialog').forEach(dialog => {
-    dialog.querySelector('.close').addEventListener('click', () => dialog.close());
-})
+    // document.querySelectorAll('.dialog').forEach(dialog => {
+    //     dialog.querySelector('.close').addEventListener('click', () => dialog.close());
+    // })

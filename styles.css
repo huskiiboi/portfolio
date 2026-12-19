@@ -196,7 +196,7 @@ nav {
 .projects {
     display: flex;
     flex-direction: column;
-    box-sizing: border-box;
+    box-sizing: border-box;    
 
     padding: 10px 50px;
     gap: 10px;
@@ -207,6 +207,8 @@ nav {
     .project-card {
         position: relative;
         display: grid;
+        text-decoration: none;
+        
         grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
         border-radius: var(--card-radius);
 
@@ -256,6 +258,9 @@ nav {
                 
                 .attribute {
                         width: fit-content;
+                        text-decoration: none;
+                        color: var(--white);
+
                         padding: 12px;
                         margin: 1px;
                         border-radius: 100px;
@@ -280,21 +285,7 @@ nav {
             border-color: var(--white);
             cursor: pointer;
         }
-        .open-details {
-            background: none;
-            border: none;
-            padding: 0;
 
-            &::after {
-                content: "";
-                position: absolute;
-                inset: 0;
-            }
-        }
-
-        &:has(.open-details:focus-visible) {
-            border-color: var(--white);
-        }
     }
 }
 
@@ -303,99 +294,20 @@ nav {
     to {opacity: 1; transform: scale(1);}
 }
 
-.dialog {
-    height: min-content;
-    width: 80%;
-
-    color: var(--white);
-    background-color: var(--card-background);
-    border: 8px solid var(--card-border);
-    border-radius: var(--card-radius);
-
-    &::backdrop {
-        background: rgba(0,0,0,.6);
-    }
-    &[open] {
-        animation: pop-in .2s ease-out;
-    }
-
-    .dialog-content {
-        padding: 20px;
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-
-        justify-content: center;
-        align-items: center;
-
-        font-family: var(--font);
-        font-size: var(--font-size-24);
-        gap: 20px;
-
-        img {
-            display: block;
-            width: 100%;
-            height: auto;
-            object-fit: cover;
-        }
-
-        .content-section {
-            display: flex;
-            flex-direction: column;
-
-            gap: 10px;
-            height: 100%;
-            h2 {
-                margin: 0;
-                font-family: var(--font-title);
-            }
-            p {
-                margin: 0;
-            }
-        }
-
-        .top-section {
-            display: flex;
-            flex-direction: row;
-            grid-column: 1 / -1;
-            width: 100%;
-            gap: 20px;
-
-            align-items: center;
-
-            h1 {
-                margin: 0;
-                font-family: var(--font-title);
-            }
-
-            .close { /* close button for the dialog window */
-                position: absolute;
-                background: transparent;
-                border: none;
-                line-height: 0;
-
-                top: 3%;
-                right: 30px;
-
-                img {
-                    display: block;
-                    width: 100%;
-                    height: auto;
-                }
-            }
-        }
-    }
-}
-
 /* --- about me --- */
 .about {
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     flex-direction: row;
     box-sizing: border-box;
     
     padding: 10px 50px;
     gap: 10px;
-    align-items: stretch;
+    align-items: center;
     justify-content: center;
+    
+
+    /* inset [horizontal-offset] [vertical-offset] [blur] [spread-radius] [color]*/
 
     .about-contents {
         display: flex;
@@ -404,12 +316,6 @@ nav {
         gap: 12px;
         padding: 20px 20px;
 
-        background-color: #191919;
-        border: 8px #131313 solid;
-        border-radius: var(--card-radius);
-
-        /* inset [horizontal-offset] [vertical-offset] [blur] [spread-radius] [color]*/
-        box-shadow: 0px 4px 10px 1px rgba(0, 0, 0, .25);
 
         .about-block {
             display: flex;
@@ -419,10 +325,10 @@ nav {
                 margin: 0;
                 color: var(--white);
                 font-size: var(--font-size-36);
+                font-family: var(--font-title);
             }
             p {
                 margin: 0;
-                color: var(--para-text);
                 font-size: var(--font-size-36);
             }
         }
